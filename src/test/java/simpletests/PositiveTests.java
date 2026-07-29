@@ -1,4 +1,4 @@
-package tests;
+package simpletests;
 
 import org.junit.jupiter.api.Test;
 
